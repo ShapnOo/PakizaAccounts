@@ -44,6 +44,7 @@ import { BulkUpdatePage } from "./pages/bulk-update/Index";
 import { FinancialPeriodSetupPage } from "./pages/financial-period/FinancialPeriodSetup";
 import { GeneralLedgerPage } from "./pages/reports/GeneralLedgerPage";
 import { BalanceSheetPage } from "./pages/balance-sheet/Index";
+import { BalanceSheetCustomizePage } from "./pages/balance-sheet-customize/Index";
 import { IncomeStatementPage } from "./pages/income-statement/Index";
 import { IncomeStatementCustomizePage } from "./pages/income-statement-customize/Index";
 import { ReceiptPaymentPage } from "./pages/receipt-payment/Index";
@@ -390,8 +391,11 @@ export default function App() {
                   {/* Balance Sheet Report Routes */}
                   <Route path="/financial-statement/balance-sheet" element={<BalanceSheetPage />} />
                   <Route path="/reports/financial-statement/balance-sheet" element={<BalanceSheetPage />} />
-                  <Route path="/accounts-report/balance-sheet" element={<BalanceSheetPage />} />
                   <Route path="/balance-sheet" element={<Navigate to="/financial-statement/balance-sheet" replace />} />
+
+                  {/* Balance Sheet Customization Routes */}
+                  <Route path="/accounts-report/balance-sheet" element={<BalanceSheetCustomizePage />} />
+                  <Route path="/balance-sheet/customize" element={<BalanceSheetCustomizePage />} />
 
                   {/* Income Statement Report Routes */}
                   <Route path="/financial-statement/income-statement" element={<IncomeStatementPage />} />
